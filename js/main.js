@@ -5,7 +5,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   // Configuração Oficial de Contato
-  const WHATSAPP_PHONE = '5563981213180'; // (63) 8121-3180 / (63) 98121-3180
+  const WHATSAPP_PHONE = '5563936180837';
   const DEFAULT_WA_MSG = 'Olá, gostaria de conhecer as soluções tecnológicas da JRBC TECH.';
 
   /* ==========================================================================
